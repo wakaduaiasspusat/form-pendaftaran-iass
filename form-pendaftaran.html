@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran | Divisi Pelatihan IASS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <img src="img/logo.png" alt="Logo" class="logo" />
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li class="dropdown">
+            <a href="#">Tentang</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Visi Misi</a></li>
+              <li><a href="#">Struktur</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#">Program</a>
+            <ul class="dropdown-content">
+              <li><a href="daftar-pelatihan.html">Daftar Pelatihan</a></li>
+              <li><a href="#">Kalender Pelatihan</a></li>
+              <li><a href="form-pendaftaran.html">Form Pendaftaran</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2>Form Pendaftaran Pelatihan</h2>
+    <form action="simpan.php" method="POST" class="form-pendaftaran">
+
+      <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" name="nama" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telepon">No. Telepon:</label>
+      <input type="text" id="telepon" name="telepon" required>
+
+      <label for="pelatihan">Pilih Pelatihan:</label>
+      <select id="pelatihan" name="pelatihan" required>
+        <option value="manajemen">Manajemen Masjid</option>
+        <option value="it">IT & Multimedia</option>
+        <option value="kepemimpinan">Kepemimpinan Pemuda</option>
+      </select>
+
+      <label for="catatan">Catatan Tambahan:</label>
+      <textarea id="catatan" name="catatan" rows="4"></textarea>
+
+      <button type="submit" class="btn">Kirim Pendaftaran</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Divisi Pelatihan IASS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
